@@ -1,4 +1,5 @@
-AJEDREZ INTELIGENTE EQUIPO: ALL THE PEOPLE
+-AJEDREZ INTELIGENTE- 
+EQUIPO: ALL THE PEOPLE
 Este es el repositorio donde el equipo del 504 Mecatrónica conformado por:
 
 SAVIÑON RAMIREZ |
